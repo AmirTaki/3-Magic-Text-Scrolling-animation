@@ -32,4 +32,5 @@ body{
 
 .paragraph span.reveal {
     color: #fff;
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff;
 }
