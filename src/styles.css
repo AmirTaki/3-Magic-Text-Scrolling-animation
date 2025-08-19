@@ -27,10 +27,13 @@ body{
     display: inline-flex;
     color: #333;
     transition: .5s;
+    opacity: 0;
 }
 
 
 .paragraph span.reveal {
     color: #fff;
     text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff;
+    opacity: 1;
 }
+
