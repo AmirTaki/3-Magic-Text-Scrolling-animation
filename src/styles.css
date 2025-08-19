@@ -22,3 +22,9 @@ body{
     line-height: 1.5em;
     text-align: center;
 }   
+
+.paragraph span {
+    display: inline-flex;
+    color: #333;
+    transition: .5s;
+}
