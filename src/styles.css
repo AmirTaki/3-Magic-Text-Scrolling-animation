@@ -28,6 +28,7 @@ body{
     color: #333;
     transition: .5s;
     opacity: 0;
+    transform: translateY(500px) rotate(0deg) scale(1);
 }
 
 
@@ -35,5 +36,7 @@ body{
     color: #fff;
     text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #fff;
     opacity: 1;
+    transform: translateY(0px) rotate(0deg) scale(1);
+
 }
 
