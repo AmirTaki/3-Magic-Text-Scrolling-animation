@@ -4,3 +4,9 @@ const spans = paragraph.textContent.trim().split(' ').map(
 );
 
 paragraph.innerHTML = spans.join('')
+
+
+window.addEventListener("scroll", (e) =>{
+    let scrollPosition = window.scrollY;
+    let paragraphTop =  paragraph.getBoundingClientRect().top;
+})
