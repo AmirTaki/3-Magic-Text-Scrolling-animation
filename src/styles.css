@@ -28,7 +28,8 @@ body{
     color: #333;
     transition: .5s;
     opacity: 0;
-    transform: translateY(500px) rotate(0deg) scale(1);
+    transform: translateY(500px) rotate(360deg) scale(1);
+    /* transform: translateY(0px) rotate(0deg) scale(10); */
 }
 
 
