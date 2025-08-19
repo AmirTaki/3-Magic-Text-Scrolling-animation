@@ -13,6 +13,7 @@ window.addEventListener("scroll", (e) =>{
     document.querySelectorAll(".paragraph span").forEach(
         (span, index) => {
             let spanTop = paragraphTop + (span.offsetHeight + 20) * index;
+            span.classList.toggle('reveal', scrollPosition > spanTop - 20)
         } 
     )
 })
